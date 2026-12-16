@@ -10,5 +10,6 @@
 | [linux/](linux/) | 리눅스 |
 
 ## 기록 규칙
-- 파일 이름: YYYY-MM-DD-주제.md (예: 2026-12-16-list-comprehension.md)
-- 배운 것, 헷갈린 것, 예제 코드를 짧게 정리
+- 주제 폴더: `번호-주제/` (예: `python/02-conditionals/`), 번호 순서대로 공부
+- 파일 이름: `번호-내용` (예: `01-even-odd.py`, `01-even-odd.cpp`)
+- 배운 것, 헷갈린 것은 코드 주석이나 같은 이름의 `.md`로 짧게 정리
